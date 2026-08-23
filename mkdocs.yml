@@ -1,0 +1,31 @@
+﻿site_name: IT & Cybersecurity Knowledge Base
+site_description: Corporate IT & Security Knowledge Base — SOC, IAM, IR, and GDPR SOPs
+repo_url: https://github.com/theworldofricharda/it-knowledgebase
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+  features:
+    - navigation.instant
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Onboarding:
+      - M365 MFA Onboarding: onboarding/SOP-01-m365-mfa-onboarding.md
+  - GDPR Compliance:
+      - DSAR IT Workflow: gdpr-compliance/SOP-02-dsar-it-workflow.md
+  - Incident Response:
+      - Workstation Isolation: incident-response/IR-01-workstation-isolation.md
+
+markdown_extensions:
+  - tables
+  - fenced_code
+  - admonition
+  - toc:
+      permalink: true
