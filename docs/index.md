@@ -1,4 +1,4 @@
-﻿# IT & Cybersecurity Knowledge Base Portal
+# IT & Cybersecurity Knowledge Base Portal
 
 Welcome to the IT Operations & SOC documentation portal. Use the index below to navigate active Standard Operating Procedures (SOPs).
 

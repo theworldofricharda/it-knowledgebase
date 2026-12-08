@@ -1,4 +1,4 @@
-﻿# SOP-IR-01: Workstation Network Isolation
+# SOP-IR-01: Workstation Network Isolation
 
 | Document Metadata | Details |
 |:---|:---|
