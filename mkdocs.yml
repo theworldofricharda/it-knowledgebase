@@ -1,5 +1,5 @@
-﻿site_name: IT & Cybersecurity Knowledge Base
-site_description: Corporate IT & Security Knowledge Base — SOC, IAM, IR, and GDPR SOPs
+site_name: IT & Cybersecurity Knowledge Base
+site_description: "Corporate IT and Security Knowledge Base: SOC, IAM, IR, and GDPR SOPs"
 repo_url: https://github.com/theworldofricharda/it-knowledgebase
 
 theme:

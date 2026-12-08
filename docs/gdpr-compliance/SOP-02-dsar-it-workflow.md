@@ -1,4 +1,4 @@
-﻿# SOP-02: GDPR Data Subject Access Request (DSAR) IT Workflow
+# SOP-02: GDPR Data Subject Access Request (DSAR) IT Workflow
 
 | Document Metadata | Details |
 |:---|:---|

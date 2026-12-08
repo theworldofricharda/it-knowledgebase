@@ -1,4 +1,4 @@
-﻿# SOP-01: Microsoft 365 MFA Onboarding & Identity Verification
+# SOP-01: Microsoft 365 MFA Onboarding & Identity Verification
 
 | Document Metadata | Details |
 |:---|:---|
